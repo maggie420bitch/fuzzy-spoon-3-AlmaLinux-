@@ -1,0 +1,8 @@
+python3 -c '
+import phonenumbers
+from phonenumbers import geocoder, carrier
+number = phonenumbers.parse("+14588678040", None)
+print("Formatted:", phonenumbers.format_number(number, phonenumbers.PhoneNumberFormat.INTERNATIONAL))
+print("Location:", geocoder.description_for_number(number, "en"))
+print("Carrier:", carrier.name_for_number(number, "en"))
+'

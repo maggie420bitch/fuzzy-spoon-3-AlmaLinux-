@@ -1,0 +1,1 @@
+docker run -it --name alma-test almalinux:10 /bin/ba
